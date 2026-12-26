@@ -1,0 +1,3 @@
+Six divided-difference integrals match Laurent truncation and signed residuals.
+Three logistic averages match the defining integral and its continuation.
+Nine smooth Abel correction tests match differentiation after integration.

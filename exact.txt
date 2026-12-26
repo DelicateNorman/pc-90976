@@ -1,0 +1,5 @@
+544 Taylor coefficients and the monomial hard-edge identities passed.
+passed order 5 inverse, prescribed series and three altered constructions
+passed order 7 inverse, prescribed series and three altered constructions
+passed order 11 inverse, prescribed series and three altered constructions
+passed order 19 inverse, prescribed series and three altered constructions
